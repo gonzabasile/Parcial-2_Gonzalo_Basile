@@ -1,0 +1,8 @@
+TICKET DE COMPRA
+-------------------------
+Producto: Impresora HP
+Cantidad: 5
+Precio unitario: $180000.6
+Subtotal: $900003.0
+-------------------------
+TOTAL: $900003.0
